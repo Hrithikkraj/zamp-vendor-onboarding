@@ -49,6 +49,9 @@ FILE_SCENARIO_DOC_TYPES = {
     "doc_not_a_document": [INCORPORATION_PROOF],
 }
 
+# The sample documents contain this company.
+HAPPY_TAX_ID = "09ABCDE0013F1Z7"
+
 
 def documents_for(vendor: VendorSubmission, tax_id: str | None = None) -> list[DocumentIn]:
     extracted_tax_id = tax_id or vendor.tax_id
@@ -84,14 +87,7 @@ def documents_for(vendor: VendorSubmission, tax_id: str | None = None) -> list[D
 
 
 def happy_vendor(db, today: date | None = None) -> VendorSubmission:
-    existing_tax_ids = set(db.scalars(select(ExistingVendor.tax_id)).all())
-    active_rows = db.scalars(
-        select(TaxRegistry).where(TaxRegistry.status == "Active").order_by(TaxRegistry.tax_id)
-    ).all()
-    active = next(
-        (row for row in active_rows if row.tax_id not in existing_tax_ids),
-        None,
-    )
+    active = db.get(TaxRegistry, HAPPY_TAX_ID)
     if active is None:
         raise RuntimeError("No active Indian tax registry row")
 

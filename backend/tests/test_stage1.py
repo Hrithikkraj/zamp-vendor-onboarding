@@ -18,10 +18,10 @@ def test_registry_summary_exact_counts(client):
     response = client.get("/api/registries/summary")
     assert response.status_code == 200
     assert response.json() == {
-        "tax_registry": 18,
-        "existing_vendors": 12,
-        "sanctions_list": 5,
-        "bank_directory": 8,
+        "tax_registry": 418,
+        "existing_vendors": 72,
+        "sanctions_list": 25,
+        "bank_directory": 18,
     }
 
 
@@ -29,7 +29,7 @@ def test_every_seed_gstin_passes_checksum():
     data_file = Path(__file__).resolve().parents[1] / "data" / "tax_registry.csv"
     with data_file.open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
-    assert len(rows) == 18
+    assert len(rows) == 418
     assert all(is_valid_gstin(row["tax_id"]) for row in rows)
 
 

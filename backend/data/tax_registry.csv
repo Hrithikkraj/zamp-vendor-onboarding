@@ -17,3 +17,403 @@ tax_id,tax_id_type,country,legal_name,address,status,registration_date
 29ABCDE0016F1Z2,GSTIN,IN,Prairie Lantern Works,"116 Market Road, Demo District",Cancelled,2020-08-15
 07ABCDE0017F1Z7,GSTIN,IN,Quartz Meadow Systems,"117 Market Road, Demo District",Cancelled,2021-09-15
 09ABCDE0018F1Z2,GSTIN,IN,Riverstone Arc Industries,"118 Market Road, Demo District",Suspended,2022-01-15
+01QUFBS0001T1Z2,GSTIN,IN,Dev River Ventures & Co,"1 MG Road, Sector 2, Jammu and Kashmir - 117920",Active,2021-02-15
+03WTSWC0002P1ZX,GSTIN,IN,Ojas Teak Wholesale LLP,"2 MG Road, Sector 3, Punjab - 125839",Cancelled,2022-03-15
+06FSDLG0003Z1ZM,GSTIN,IN,Neel Amber Craft & Co,"3 MG Road, Sector 4, Haryana - 133758",Active,2023-04-15
+07HTGUH0004P1ZD,GSTIN,IN,Harsh Banyan Imports Private Limited,"4 MG Road, Sector 5, Delhi - 141677",Active,2024-05-15
+08SMSZH0005H1Z8,GSTIN,IN,Rohan Maple (Prop. Bazaar Stores),"5 MG Road, Sector 6, Rajasthan - 149596",Active,2025-06-15
+09KVJXR0006D1Z6,GSTIN,IN,Eshan Quartz Metals LLP,"6 MG Road, Sector 7, Uttar Pradesh - 157515",Active,2026-07-15
+10GZRMP0007C1Z0,GSTIN,IN,Rohan Nectar Packaging & Co,"7 MG Road, Sector 8, Bihar - 165434",Active,2020-08-15
+19PUITM0008Z1Z5,GSTIN,IN,Ritu Umber (Prop. Textiles Foods),"8 MG Road, Sector 9, West Bengal - 173353",Active,2021-09-15
+22PIHYX0009J1ZH,GSTIN,IN,Bhavya Velvet Zari LLP,"9 MG Road, Sector 1, Chhattisgarh - 181272",Active,2022-01-15
+23ZSSOD0010W1ZV,GSTIN,IN,Kiran Granite Hardware & Co,"10 MG Road, Sector 2, Madhya Pradesh - 189191",Suspended,2023-02-15
+24PGRIU0011L1Z9,GSTIN,IN,Uday Willow Nursery LLP,"11 MG Road, Sector 3, Gujarat - 197110",Active,2024-03-15
+27ATGMM0012H1ZA,GSTIN,IN,Laksh Olive Nursery & Co,"12 MG Road, Sector 4, Maharashtra, Maharashtra - 205029",Active,2025-04-15
+29UHHME0013R1ZW,GSTIN,IN,Ritu Amber Kitchenware LLP,"13 MG Road, Sector 5, Karnataka - 212948",Active,2026-05-15
+32BFUCR0014H1ZB,GSTIN,IN,Mohan Pebble Depot Private Limited,"14 MG Road, Sector 6, Kerala - 220867",Active,2020-06-15
+33LUUMO0015Y1ZM,GSTIN,IN,Sameer Granite Agro & Co,"15 MG Road, Sector 7, Tamil Nadu - 228786",Active,2021-07-15
+01VXMEE0016X1ZD,GSTIN,IN,Sri Bhavya Harbor Organics Pvt Ltd,"16 MG Road, Sector 8, Jammu and Kashmir - 236705",Active,2022-08-15
+03JRTPB0017A1ZG,GSTIN,IN,Vikram Xenia (Prop. Depot Foods),"17 MG Road, Sector 9, Punjab - 244624",Cancelled,2023-09-15
+06YRHXS0018C1Z5,GSTIN,IN,Laksh Nectar Organics & Co,"18 MG Road, Sector 1, Haryana - 252543",Active,2024-01-15
+07YMARR0019H1ZM,GSTIN,IN,Uday Banyan Ventures LLP,"19 MG Road, Sector 2, Delhi - 260462",Active,2025-02-15
+08GTQLZ0020G1ZL,GSTIN,IN,Farah Kite Jewels LLP,"20 MG Road, Sector 3, Rajasthan - 268381",Active,2026-03-15
+09NTCAK0021A1Z3,GSTIN,IN,Sri Pooja Quartz Jewels Pvt Ltd,"21 MG Road, Sector 4, Uttar Pradesh - 276300",Active,2020-04-15
+10JGLCI0022H1ZP,GSTIN,IN,Eshan Quartz Depot Private Limited,"22 MG Road, Sector 5, Bihar - 284219",Suspended,2021-05-15
+19STSNF0023U1ZO,GSTIN,IN,Sri Nisha Jasmine Textiles Pvt Ltd,"23 MG Road, Sector 6, West Bengal - 292138",Active,2022-06-15
+22QWQAQ0024F1Z9,GSTIN,IN,Sri Sameer Banyan Ventures Pvt Ltd,"24 MG Road, Sector 7, Chhattisgarh - 300057",Suspended,2023-07-15
+23CZLQG0025H1ZS,GSTIN,IN,Sri Vikram River Imports Pvt Ltd,"25 MG Road, Sector 8, Madhya Pradesh - 307976",Active,2024-08-15
+24IJSGJ0026R1Z5,GSTIN,IN,Sri Uday Teak Craft Pvt Ltd,"26 MG Road, Sector 9, Gujarat - 315895",Active,2025-09-15
+27TTMBS0027T1Z6,GSTIN,IN,Charu Banyan Wholesale & Co,"27 MG Road, Sector 1, Maharashtra, Maharashtra - 323814",Active,2026-01-15
+29NXGIK0028I1ZK,GSTIN,IN,Sri Laksh Amber Jewels Pvt Ltd,"28 MG Road, Sector 2, Karnataka - 331733",Active,2020-02-15
+32DGQKX0029R1ZW,GSTIN,IN,Laksh Harbor Imports & Co,"29 MG Road, Sector 3, Kerala - 339652",Active,2021-03-15
+33UJFLN0030Q1ZY,GSTIN,IN,Vikram River Quarry LLP,"30 MG Road, Sector 4, Tamil Nadu - 347571",Active,2022-04-15
+01YQISF0031S1Z9,GSTIN,IN,Sri Ojas Ivory Exports Pvt Ltd,"31 MG Road, Sector 5, Jammu and Kashmir - 355490",Active,2023-05-15
+03LCWOH0032K1ZI,GSTIN,IN,Sri Tanvi Maple Kitchenware Pvt Ltd,"32 MG Road, Sector 6, Punjab - 363409",Active,2024-06-15
+06KPFOT0033V1Z4,GSTIN,IN,Farah Copper (Prop. Agro Spices),"33 MG Road, Sector 7, Haryana - 371328",Suspended,2025-07-15
+07VDJXO0034A1Z5,GSTIN,IN,Sameer Granite Utilities LLP,"34 MG Road, Sector 8, Delhi - 379247",Active,2026-08-15
+08GTLRS0035Z1ZB,GSTIN,IN,Farah Xenia (Prop. Craft Spices),"35 MG Road, Sector 9, Rajasthan - 387166",Cancelled,2020-09-15
+09PIZJL0036O1ZG,GSTIN,IN,Sri Kavya Velvet Agro Pvt Ltd,"36 MG Road, Sector 1, Uttar Pradesh - 395085",Active,2021-01-15
+10VPFYV0037N1ZU,GSTIN,IN,Rohan Jasmine Nursery Private Limited,"37 MG Road, Sector 2, Bihar - 403004",Active,2022-02-15
+19MGKGD0038P1ZD,GSTIN,IN,Prisha Quartz Metals LLP,"38 MG Road, Sector 3, West Bengal - 410923",Active,2023-03-15
+22IYPPC0039B1ZY,GSTIN,IN,Meera Velvet Grains Private Limited,"39 MG Road, Sector 4, Chhattisgarh - 418842",Active,2024-04-15
+23BKUDD0040B1ZL,GSTIN,IN,Ritu Pebble Craft & Co,"40 MG Road, Sector 5, Madhya Pradesh - 426761",Active,2025-05-15
+24ESPBL0041I1ZL,GSTIN,IN,Yash Kite Spices Private Limited,"41 MG Road, Sector 6, Gujarat - 434680",Active,2026-06-15
+27LAGOM0042Q1Z9,GSTIN,IN,Jatin Granite Foods & Co,"42 MG Road, Sector 7, Maharashtra, Maharashtra - 442599",Active,2020-07-15
+29RGYYS0043J1ZS,GSTIN,IN,Nakul Jasmine Foods Private Limited,"43 MG Road, Sector 8, Karnataka - 450518",Active,2021-08-15
+32SHSTY0044M1Z5,GSTIN,IN,Ojas Fern Ventures LLP,"44 MG Road, Sector 9, Kerala - 458437",Active,2022-09-15
+33VZQVC0045B1Z5,GSTIN,IN,Harsh River (Prop. Foods Stores),"45 MG Road, Sector 1, Tamil Nadu - 466356",Cancelled,2023-01-15
+01YAZTL0046Y1ZY,GSTIN,IN,Nisha Banyan Logistics & Co,"46 MG Road, Sector 2, Jammu and Kashmir - 474275",Suspended,2024-02-15
+03HLGFC0047U1ZG,GSTIN,IN,Nisha Granite Nursery LLP,"47 MG Road, Sector 3, Punjab - 482194",Active,2025-03-15
+06IHPXM0048N1ZB,GSTIN,IN,Ritu Amber Agro & Co,"48 MG Road, Sector 4, Haryana - 490113",Active,2026-04-15
+07AFEOW0049Z1ZF,GSTIN,IN,Uday River (Prop. Metals Spices),"49 MG Road, Sector 5, Delhi - 498032",Active,2020-05-15
+08DGRBJ0050R1ZM,GSTIN,IN,Neel Zephyr Textiles Private Limited,"50 MG Road, Sector 6, Rajasthan - 505951",Active,2021-06-15
+09KPHEG0051R1Z0,GSTIN,IN,Dev Olive Wholesale LLP,"51 MG Road, Sector 7, Uttar Pradesh - 513870",Active,2022-07-15
+10DFFXW0052W1ZH,GSTIN,IN,Charu Ember Quarry Private Limited,"52 MG Road, Sector 8, Bihar - 521789",Active,2023-08-15
+19LDEJN0053X1ZU,GSTIN,IN,Kavya Yellow Logistics LLP,"53 MG Road, Sector 9, West Bengal - 529708",Active,2024-09-15
+22RFLBW0054H1ZU,GSTIN,IN,Sri Laksh Dawn Wholesale Pvt Ltd,"54 MG Road, Sector 1, Chhattisgarh - 537627",Active,2025-01-15
+23NUXEK0055B1Z6,GSTIN,IN,Sri Jatin Quartz Quarry Pvt Ltd,"55 MG Road, Sector 2, Madhya Pradesh - 545546",Active,2026-02-15
+24LXQDS0056L1ZF,GSTIN,IN,Prisha River Zari Private Limited,"56 MG Road, Sector 3, Gujarat - 553465",Active,2020-03-15
+27CXDIM0057S1ZB,GSTIN,IN,Sri Ritu Banyan Utilities Pvt Ltd,"57 MG Road, Sector 4, Maharashtra, Maharashtra - 561384",Active,2021-04-15
+29ZLUOG0058X1ZA,GSTIN,IN,Laksh Yellow Craft LLP,"58 MG Road, Sector 5, Karnataka - 569303",Active,2022-05-15
+32FTIFV0059Q1ZK,GSTIN,IN,Ira Saffron Logistics Private Limited,"59 MG Road, Sector 6, Kerala - 577222",Active,2023-06-15
+33NSMYQ0060M1ZP,GSTIN,IN,Kavya Saffron Kitchenware Private Limited,"60 MG Road, Sector 7, Tamil Nadu - 585141",Active,2024-07-15
+01AVFNF0061G1ZJ,GSTIN,IN,Dev Lotus Metals & Co,"61 MG Road, Sector 8, Jammu and Kashmir - 593060",Active,2025-08-15
+03XNWFK0062P1ZJ,GSTIN,IN,Nisha Banyan (Prop. Textiles Spices),"62 MG Road, Sector 9, Punjab - 600979",Active,2026-09-15
+06SFYWE0063J1ZF,GSTIN,IN,Sana Teak Bazaar Private Limited,"63 MG Road, Sector 1, Haryana - 608898",Active,2020-01-15
+07QJRUZ0064K1ZT,GSTIN,IN,Zoya Granite Spices LLP,"64 MG Road, Sector 2, Delhi - 616817",Active,2021-02-15
+08LJQYA0065G1ZM,GSTIN,IN,Nakul Lotus Zari LLP,"65 MG Road, Sector 3, Rajasthan - 624736",Suspended,2022-03-15
+09HGIQZ0066U1Z0,GSTIN,IN,Jatin Teak Spices & Co,"66 MG Road, Sector 4, Uttar Pradesh - 632655",Active,2023-04-15
+10ZWRNC0067P1ZV,GSTIN,IN,Bhavya Dawn Hardware Private Limited,"67 MG Road, Sector 5, Bihar - 640574",Active,2024-05-15
+19FPPPR0068W1ZF,GSTIN,IN,Sri Charu Umber Spices Pvt Ltd,"68 MG Road, Sector 6, West Bengal - 648493",Active,2025-06-15
+22YQMFJ0069D1Z5,GSTIN,IN,Eshan Pebble Organics Private Limited,"69 MG Road, Sector 7, Chhattisgarh - 656412",Active,2026-07-15
+23JWXTB0070D1ZH,GSTIN,IN,Ritu Harbor (Prop. Nursery Spices),"70 MG Road, Sector 8, Madhya Pradesh - 664331",Active,2020-08-15
+24ARPMI0071G1Z6,GSTIN,IN,Pooja Kite Imports LLP,"71 MG Road, Sector 9, Gujarat - 672250",Cancelled,2021-09-15
+27COAFF0072F1Z2,GSTIN,IN,Jatin Xenia Utilities Private Limited,"72 MG Road, Sector 1, Maharashtra, Maharashtra - 680169",Active,2022-01-15
+29QTUXA0073E1ZV,GSTIN,IN,Farah River Yarns LLP,"73 MG Road, Sector 2, Karnataka - 688088",Active,2023-02-15
+32LODRR0074I1ZP,GSTIN,IN,Sri Harsh Banyan Jewels Pvt Ltd,"74 MG Road, Sector 3, Kerala - 696007",Active,2024-03-15
+33OLQTS0075H1ZA,GSTIN,IN,Zoya Yellow (Prop. Organics Stores),"75 MG Road, Sector 4, Tamil Nadu - 703926",Active,2025-04-15
+01SPRGO0076A1ZC,GSTIN,IN,Charu Amber Textiles & Co,"76 MG Road, Sector 5, Jammu and Kashmir - 711845",Active,2026-05-15
+03CAYRL0077I1ZA,GSTIN,IN,Sri Tanvi Yellow Packaging Pvt Ltd,"77 MG Road, Sector 6, Punjab - 719764",Active,2020-06-15
+06MXNRD0078R1ZJ,GSTIN,IN,Sri Uday Maple Retail Pvt Ltd,"78 MG Road, Sector 7, Haryana - 727683",Active,2021-07-15
+07ULIAX0079G1Z3,GSTIN,IN,Ojas Xenia Organics & Co,"79 MG Road, Sector 8, Delhi - 735602",Active,2022-08-15
+08ADDDC0080K1ZK,GSTIN,IN,Zoya Dawn Bazaar & Co,"80 MG Road, Sector 9, Rajasthan - 743521",Suspended,2023-09-15
+09HEDVH0081R1ZO,GSTIN,IN,Nisha Yellow Utilities Private Limited,"81 MG Road, Sector 1, Uttar Pradesh - 751440",Active,2024-01-15
+10UTKII0082V1Z6,GSTIN,IN,Prisha Teak Hardware Private Limited,"82 MG Road, Sector 2, Bihar - 759359",Active,2025-02-15
+19YIQMI0083U1ZT,GSTIN,IN,Nisha Kite Wholesale LLP,"83 MG Road, Sector 3, West Bengal - 767278",Active,2026-03-15
+22LXNDP0084W1ZZ,GSTIN,IN,Sameer Maple (Prop. Depot Stores),"84 MG Road, Sector 4, Chhattisgarh - 775197",Active,2020-04-15
+23BVHAD0085Y1ZU,GSTIN,IN,Mohan Teak Quarry & Co,"85 MG Road, Sector 5, Madhya Pradesh - 783116",Active,2021-05-15
+24XEXOZ0086P1ZR,GSTIN,IN,Dev Olive Retail Private Limited,"86 MG Road, Sector 6, Gujarat - 791035",Active,2022-06-15
+27EMDWE0087F1ZW,GSTIN,IN,Sri Mohan Umber Utilities Pvt Ltd,"87 MG Road, Sector 7, Maharashtra, Maharashtra - 798954",Suspended,2023-07-15
+29JXGQV0088F1ZS,GSTIN,IN,Gauri Xenia Foods LLP,"88 MG Road, Sector 8, Karnataka - 806873",Active,2024-08-15
+32JPBRO0089T1Z1,GSTIN,IN,Meera Saffron Foods LLP,"89 MG Road, Sector 9, Kerala - 814792",Cancelled,2025-09-15
+33ATRPI0090W1ZV,GSTIN,IN,Ojas Quartz Kitchenware LLP,"90 MG Road, Sector 1, Tamil Nadu - 822711",Active,2026-01-15
+01UFGDP0091P1ZH,GSTIN,IN,Tanvi Banyan Quarry & Co,"91 MG Road, Sector 2, Jammu and Kashmir - 830630",Active,2020-02-15
+03BYAUN0092V1ZP,GSTIN,IN,Jatin Teak Zari LLP,"92 MG Road, Sector 3, Punjab - 838549",Active,2021-03-15
+06OFXVR0093O1ZT,GSTIN,IN,Ojas Granite Exports & Co,"93 MG Road, Sector 4, Haryana - 846468",Active,2022-04-15
+07OKMHK0094E1ZB,GSTIN,IN,Sri Bhavya Yellow Imports Pvt Ltd,"94 MG Road, Sector 5, Delhi - 854387",Active,2023-05-15
+08VSCZY0095L1Z1,GSTIN,IN,Meera Olive Yarns Private Limited,"95 MG Road, Sector 6, Rajasthan - 862306",Active,2024-06-15
+09TPPBR0096F1ZQ,GSTIN,IN,Mohan Kite Ventures & Co,"96 MG Road, Sector 7, Uttar Pradesh - 870225",Active,2025-07-15
+10NVYWG0097K1ZK,GSTIN,IN,Sri Ira Granite Agro Pvt Ltd,"97 MG Road, Sector 8, Bihar - 878144",Active,2026-08-15
+19LKRUT0098A1Z8,GSTIN,IN,Meera Olive Agro & Co,"98 MG Road, Sector 9, West Bengal - 886063",Active,2020-09-15
+22WXQPV0099Z1ZD,GSTIN,IN,Tanvi Copper Kitchenware LLP,"99 MG Road, Sector 1, Chhattisgarh - 893982",Active,2021-01-15
+23CXDAN0100G1Z4,GSTIN,IN,Sri Pooja Dawn Depot Pvt Ltd,"100 MG Road, Sector 2, Madhya Pradesh - 901901",Active,2022-02-15
+24YPDUU0101Q1ZY,GSTIN,IN,Yash Ember Grains & Co,"101 MG Road, Sector 3, Gujarat - 909820",Active,2023-03-15
+27SNTFW0102D1Z5,GSTIN,IN,Harsh Teak Depot LLP,"102 MG Road, Sector 4, Maharashtra, Maharashtra - 917739",Suspended,2024-04-15
+29HMSEF0103O1ZA,GSTIN,IN,Eshan Lotus (Prop. Depot Supplies),"103 MG Road, Sector 5, Karnataka - 925658",Active,2025-05-15
+32TMPYM0104W1ZL,GSTIN,IN,Jatin Yellow (Prop. Quarry Stores),"104 MG Road, Sector 6, Kerala - 933577",Suspended,2026-06-15
+33GKENL0105H1ZS,GSTIN,IN,Yash Ivory Craft & Co,"105 MG Road, Sector 7, Tamil Nadu - 941496",Active,2020-07-15
+01AOXWS0106U1ZX,GSTIN,IN,Farah Maple Foods Private Limited,"106 MG Road, Sector 8, Jammu and Kashmir - 949415",Active,2021-08-15
+03CEXVN0107D1ZH,GSTIN,IN,Kiran Umber (Prop. Nursery Foods),"107 MG Road, Sector 9, Punjab - 957334",Active,2022-09-15
+06SHVEU0108G1ZC,GSTIN,IN,Zoya Umber Kitchenware LLP,"108 MG Road, Sector 1, Haryana - 965253",Active,2023-01-15
+07IGZRB0109N1ZU,GSTIN,IN,Sri Kiran Harbor Ventures Pvt Ltd,"109 MG Road, Sector 2, Delhi - 973172",Active,2024-02-15
+08QXNXN0110K1ZM,GSTIN,IN,Neel Zephyr Jewels LLP,"110 MG Road, Sector 3, Rajasthan - 981091",Active,2025-03-15
+09ANJCB0111O1ZY,GSTIN,IN,Nisha Amber Agro LLP,"111 MG Road, Sector 4, Uttar Pradesh - 989010",Active,2026-04-15
+10CHFKA0112I1ZP,GSTIN,IN,Charu Ember Wholesale LLP,"112 MG Road, Sector 5, Bihar - 116929",Active,2020-05-15
+19BKTJH0113V1ZR,GSTIN,IN,Kiran River Textiles & Co,"113 MG Road, Sector 6, West Bengal - 124848",Active,2021-06-15
+22DCMQT0114T1Z3,GSTIN,IN,Eshan Jasmine Packaging & Co,"114 MG Road, Sector 7, Chhattisgarh - 132767",Cancelled,2022-07-15
+23WVJYZ0115X1ZN,GSTIN,IN,Nakul Saffron Wholesale LLP,"115 MG Road, Sector 8, Madhya Pradesh - 140686",Active,2023-08-15
+24WXGTZ0116Q1Z7,GSTIN,IN,Rohan Dawn (Prop. Logistics Supplies),"116 MG Road, Sector 9, Gujarat - 148605",Active,2024-09-15
+27VNRAP0117N1ZT,GSTIN,IN,Meera Quartz Nursery LLP,"117 MG Road, Sector 1, Maharashtra, Maharashtra - 156524",Active,2025-01-15
+29KAXYE0118B1Z7,GSTIN,IN,Ira Nectar Jewels & Co,"118 MG Road, Sector 2, Karnataka - 164443",Active,2026-02-15
+32RZWKX0119W1Z0,GSTIN,IN,Vikram Dawn Exports LLP,"119 MG Road, Sector 3, Kerala - 172362",Active,2020-03-15
+33VWRKO0120H1ZG,GSTIN,IN,Sri Aarav Olive Organics Pvt Ltd,"120 MG Road, Sector 4, Tamil Nadu - 180281",Active,2021-04-15
+01VZDLA0121C1ZG,GSTIN,IN,Jatin Zephyr Ventures LLP,"121 MG Road, Sector 5, Jammu and Kashmir - 188200",Active,2022-05-15
+03FAEYY0122C1ZR,GSTIN,IN,Vikram Maple Hardware LLP,"122 MG Road, Sector 6, Punjab - 196119",Active,2023-06-15
+06HTIWM0123K1ZA,GSTIN,IN,Uday Willow Imports LLP,"123 MG Road, Sector 7, Haryana - 204038",Active,2024-07-15
+07FSKUL0124J1ZG,GSTIN,IN,Sri Dev Teak Quarry Pvt Ltd,"124 MG Road, Sector 8, Delhi - 211957",Active,2025-08-15
+08SFQYT0125Y1ZB,GSTIN,IN,Farah Velvet Nursery LLP,"125 MG Road, Sector 9, Rajasthan - 219876",Active,2026-09-15
+09GRYRE0126E1ZL,GSTIN,IN,Sri Mohan Kite Foods Pvt Ltd,"126 MG Road, Sector 1, Uttar Pradesh - 227795",Active,2020-01-15
+10VTBPI0127L1ZQ,GSTIN,IN,Prisha Lotus Utilities LLP,"127 MG Road, Sector 2, Bihar - 235714",Active,2021-02-15
+19VICTW0128L1Z6,GSTIN,IN,Kavya Yellow Wholesale Private Limited,"128 MG Road, Sector 3, West Bengal - 243633",Active,2022-03-15
+22IBQBM0129Y1ZH,GSTIN,IN,Sri Zoya Jasmine Logistics Pvt Ltd,"129 MG Road, Sector 4, Chhattisgarh - 251552",Active,2023-04-15
+23FNUKT0130D1ZD,GSTIN,IN,Bhavya Yellow (Prop. Grains Supplies),"130 MG Road, Sector 5, Madhya Pradesh - 259471",Active,2024-05-15
+24IAALW0131Y1Z6,GSTIN,IN,Laksh Granite Imports Private Limited,"131 MG Road, Sector 6, Gujarat - 267390",Active,2025-06-15
+27TWSFA0132T1Z6,GSTIN,IN,Uday Velvet Agro & Co,"132 MG Road, Sector 7, Maharashtra, Maharashtra - 275309",Active,2026-07-15
+29COQPL0133G1ZV,GSTIN,IN,Neel Saffron Craft & Co,"133 MG Road, Sector 8, Karnataka - 283228",Cancelled,2020-08-15
+32GFYUV0134W1ZX,GSTIN,IN,Sri Mohan Nectar Bazaar Pvt Ltd,"134 MG Road, Sector 9, Kerala - 291147",Active,2021-09-15
+33MNPJF0135H1ZD,GSTIN,IN,Harsh Umber Craft & Co,"135 MG Road, Sector 1, Tamil Nadu - 299066",Active,2022-01-15
+01YPCSK0136I1ZQ,GSTIN,IN,Sri Rohan Pebble Organics Pvt Ltd,"136 MG Road, Sector 2, Jammu and Kashmir - 306985",Active,2023-02-15
+03NOLQO0137P1ZB,GSTIN,IN,Pooja Ember Exports & Co,"137 MG Road, Sector 3, Punjab - 314904",Active,2024-03-15
+06ODFLE0138S1ZA,GSTIN,IN,Sri Nisha Xenia Depot Pvt Ltd,"138 MG Road, Sector 4, Haryana - 322823",Active,2025-04-15
+07XXQJI0139R1ZK,GSTIN,IN,Pooja Banyan (Prop. Quarry Supplies),"139 MG Road, Sector 5, Delhi - 330742",Suspended,2026-05-15
+08QFRGD0140U1Z2,GSTIN,IN,Nakul Olive Spices LLP,"140 MG Road, Sector 6, Rajasthan - 338661",Active,2020-06-15
+09JNGHP0141L1Z4,GSTIN,IN,Bhavya Banyan Spices LLP,"141 MG Road, Sector 7, Uttar Pradesh - 346580",Active,2021-07-15
+10QDOCI0142R1ZV,GSTIN,IN,Sameer Nectar (Prop. Kitchenware Supplies),"142 MG Road, Sector 8, Bihar - 354499",Cancelled,2022-08-15
+19IAGRM0143O1Z5,GSTIN,IN,Charu Lotus (Prop. Exports Spices),"143 MG Road, Sector 9, West Bengal - 362418",Active,2023-09-15
+22ZSYMK0144Q1ZP,GSTIN,IN,Tanvi Harbor Grains & Co,"144 MG Road, Sector 1, Chhattisgarh - 370337",Active,2024-01-15
+23QVWGE0145G1ZV,GSTIN,IN,Laksh Lotus Kitchenware Private Limited,"145 MG Road, Sector 2, Madhya Pradesh - 378256",Active,2025-02-15
+24RIKLE0146F1ZK,GSTIN,IN,Pooja Velvet Wholesale Private Limited,"146 MG Road, Sector 3, Gujarat - 386175",Active,2026-03-15
+27HLVAS0147A1ZP,GSTIN,IN,Sameer Dawn Metals Private Limited,"147 MG Road, Sector 4, Maharashtra, Maharashtra - 394094",Active,2020-04-15
+29JDZKD0148Z1ZA,GSTIN,IN,Ojas Olive Zari LLP,"148 MG Road, Sector 5, Karnataka - 402013",Active,2021-05-15
+32SATNQ0149W1ZC,GSTIN,IN,Sri Uday Jasmine Yarns Pvt Ltd,"149 MG Road, Sector 6, Kerala - 409932",Active,2022-06-15
+33WDTHG0150A1Z3,GSTIN,IN,Sri Charu Teak Retail Pvt Ltd,"150 MG Road, Sector 7, Tamil Nadu - 417851",Active,2023-07-15
+01ZWZRM0151M1ZH,GSTIN,IN,Sri Charu Saffron Nursery Pvt Ltd,"151 MG Road, Sector 8, Jammu and Kashmir - 425770",Active,2024-08-15
+03AMMGD0152A1ZJ,GSTIN,IN,Nakul Willow Packaging Private Limited,"152 MG Road, Sector 9, Punjab - 433689",Active,2025-09-15
+06ETQJX0153D1ZT,GSTIN,IN,Harsh Saffron Retail LLP,"153 MG Road, Sector 1, Haryana - 441608",Active,2026-01-15
+07BMUEY0154V1ZC,GSTIN,IN,Pooja Xenia Hardware Private Limited,"154 MG Road, Sector 2, Delhi - 449527",Active,2020-02-15
+08USOER0155I1ZH,GSTIN,IN,Nakul Ivory (Prop. Grains Foods),"155 MG Road, Sector 3, Rajasthan - 457446",Active,2021-03-15
+09MJGPD0156E1ZC,GSTIN,IN,Sri Sameer Willow Imports Pvt Ltd,"156 MG Road, Sector 4, Uttar Pradesh - 465365",Active,2022-04-15
+10YGISO0157M1ZN,GSTIN,IN,Sri Aarav Banyan Bazaar Pvt Ltd,"157 MG Road, Sector 5, Bihar - 473284",Active,2023-05-15
+19NWMJI0158K1Z6,GSTIN,IN,Aarav Zephyr Wholesale LLP,"158 MG Road, Sector 6, West Bengal - 481203",Active,2024-06-15
+22FEHLK0159Q1ZE,GSTIN,IN,Yash Fern Utilities & Co,"159 MG Road, Sector 7, Chhattisgarh - 489122",Active,2025-07-15
+23BULZJ0160H1ZE,GSTIN,IN,Rohan Saffron Ventures Private Limited,"160 MG Road, Sector 8, Madhya Pradesh - 497041",Active,2026-08-15
+24CQQTF0161I1ZQ,GSTIN,IN,Pooja Teak Logistics LLP,"161 MG Road, Sector 9, Gujarat - 504960",Active,2020-09-15
+27FNSPA0162H1Z0,GSTIN,IN,Uday Saffron Utilities & Co,"162 MG Road, Sector 1, Maharashtra, Maharashtra - 512879",Cancelled,2021-01-15
+29SPDLW0163F1ZJ,GSTIN,IN,Sri Charu Ivory Craft Pvt Ltd,"163 MG Road, Sector 2, Karnataka - 520798",Active,2022-02-15
+32EEGVK0164Y1ZI,GSTIN,IN,Sana Fern Organics LLP,"164 MG Road, Sector 3, Kerala - 528717",Active,2023-03-15
+33TFELY0165N1ZS,GSTIN,IN,Harsh Maple Logistics Private Limited,"165 MG Road, Sector 4, Tamil Nadu - 536636",Active,2024-04-15
+01UUQGK0166R1Z7,GSTIN,IN,Nisha Maple Exports Private Limited,"166 MG Road, Sector 5, Jammu and Kashmir - 544555",Active,2025-05-15
+03EJPQI0167Z1Z6,GSTIN,IN,Sri Farah Banyan Textiles Pvt Ltd,"167 MG Road, Sector 6, Punjab - 552474",Active,2026-06-15
+06KYUAU0168N1Z3,GSTIN,IN,Sri Ira Maple Imports Pvt Ltd,"168 MG Road, Sector 7, Haryana - 560393",Active,2020-07-15
+07PRPSE0169C1ZG,GSTIN,IN,Sri Eshan Granite Imports Pvt Ltd,"169 MG Road, Sector 8, Delhi - 568312",Active,2021-08-15
+08EGPQN0170H1Z4,GSTIN,IN,Zoya Velvet Grains & Co,"170 MG Road, Sector 9, Rajasthan - 576231",Cancelled,2022-09-15
+09UQMVA0171I1Z3,GSTIN,IN,Jatin Maple Agro Private Limited,"171 MG Road, Sector 1, Uttar Pradesh - 584150",Active,2023-01-15
+10YPWPA0172B1ZY,GSTIN,IN,Prisha Copper Craft & Co,"172 MG Road, Sector 2, Bihar - 592069",Active,2024-02-15
+19DBRXC0173X1Z7,GSTIN,IN,Aarav Jasmine (Prop. Spices Spices),"173 MG Road, Sector 3, West Bengal - 599988",Cancelled,2025-03-15
+22BLMQS0174L1ZR,GSTIN,IN,Sameer Maple Organics & Co,"174 MG Road, Sector 4, Chhattisgarh - 607907",Active,2026-04-15
+23RTMYP0175W1ZT,GSTIN,IN,Kavya Teak Foods Private Limited,"175 MG Road, Sector 5, Madhya Pradesh - 615826",Active,2020-05-15
+24YTNZK0176E1ZM,GSTIN,IN,Sri Ojas Pebble Metals Pvt Ltd,"176 MG Road, Sector 6, Gujarat - 623745",Active,2021-06-15
+27ZXYIL0177G1ZO,GSTIN,IN,Farah Amber Ventures LLP,"177 MG Road, Sector 7, Maharashtra, Maharashtra - 631664",Active,2022-07-15
+29VOSAV0178T1ZR,GSTIN,IN,Jatin Velvet Hardware Private Limited,"178 MG Road, Sector 8, Karnataka - 639583",Active,2023-08-15
+32PDKUJ0179T1ZB,GSTIN,IN,Yash Quartz Hardware Private Limited,"179 MG Road, Sector 9, Kerala - 647502",Cancelled,2024-09-15
+33GRWGK0180Y1Z2,GSTIN,IN,Prisha Granite Jewels Private Limited,"180 MG Road, Sector 1, Tamil Nadu - 655421",Active,2025-01-15
+01CNELA0181E1Z6,GSTIN,IN,Vikram Velvet Bazaar Private Limited,"181 MG Road, Sector 2, Jammu and Kashmir - 663340",Active,2026-02-15
+03EAIHX0182N1ZP,GSTIN,IN,Nakul Zephyr Bazaar LLP,"182 MG Road, Sector 3, Punjab - 671259",Active,2020-03-15
+06VWPIM0183L1ZX,GSTIN,IN,Tanvi Velvet (Prop. Retail Stores),"183 MG Road, Sector 4, Haryana - 679178",Active,2021-04-15
+07KMSBY0184K1ZR,GSTIN,IN,Neel Ivory Metals LLP,"184 MG Road, Sector 5, Delhi - 687097",Active,2022-05-15
+08JRZEX0185Y1ZB,GSTIN,IN,Tanvi Amber Wholesale Private Limited,"185 MG Road, Sector 6, Rajasthan - 695016",Active,2023-06-15
+09GAPIE0186N1ZG,GSTIN,IN,Neel Granite Ventures LLP,"186 MG Road, Sector 7, Uttar Pradesh - 702935",Active,2024-07-15
+10PIXPB0187J1ZV,GSTIN,IN,Sri Dev Dawn Zari Pvt Ltd,"187 MG Road, Sector 8, Bihar - 710854",Active,2025-08-15
+19FWMZK0188F1ZL,GSTIN,IN,Farah Granite Retail & Co,"188 MG Road, Sector 9, West Bengal - 718773",Active,2026-09-15
+22FBDLI0189O1ZO,GSTIN,IN,Prisha Kite Grains & Co,"189 MG Road, Sector 1, Chhattisgarh - 726692",Active,2020-01-15
+23ZKDHI0190S1ZR,GSTIN,IN,Sana Ivory Textiles & Co,"190 MG Road, Sector 2, Madhya Pradesh - 734611",Active,2021-02-15
+24YMWBT0191Q1Z7,GSTIN,IN,Ojas Quartz Nursery Private Limited,"191 MG Road, Sector 3, Gujarat - 742530",Active,2022-03-15
+27YLBOF0192H1ZT,GSTIN,IN,Sana Kite (Prop. Packaging Foods),"192 MG Road, Sector 4, Maharashtra, Maharashtra - 750449",Suspended,2023-04-15
+29TMQUA0193S1ZI,GSTIN,IN,Ira Saffron Depot LLP,"193 MG Road, Sector 5, Karnataka - 758368",Active,2024-05-15
+32DYPLN0194X1ZI,GSTIN,IN,Jatin Umber Metals & Co,"194 MG Road, Sector 6, Kerala - 766287",Active,2025-06-15
+33QUVZC0195I1ZH,GSTIN,IN,Kavya Teak Retail LLP,"195 MG Road, Sector 7, Tamil Nadu - 774206",Cancelled,2026-07-15
+01ITAOO0196E1Z1,GSTIN,IN,Sri Gauri Copper Hardware Pvt Ltd,"196 MG Road, Sector 8, Jammu and Kashmir - 782125",Active,2020-08-15
+03UGWIL0197W1Z3,GSTIN,IN,Neel Jasmine Exports & Co,"197 MG Road, Sector 9, Punjab - 790044",Active,2021-09-15
+06BLUCZ0198N1ZN,GSTIN,IN,Sri Ojas Teak Spices Pvt Ltd,"198 MG Road, Sector 1, Haryana - 797963",Active,2022-01-15
+07PAWEK0199O1Z0,GSTIN,IN,Jatin Nectar Bazaar & Co,"199 MG Road, Sector 2, Delhi - 805882",Active,2023-02-15
+08PRHYL0200E1ZJ,GSTIN,IN,Sri Kavya Nectar Utilities Pvt Ltd,"200 MG Road, Sector 3, Rajasthan - 813801",Active,2024-03-15
+09ZQEPW0201K1Z5,GSTIN,IN,Vikram Maple Bazaar & Co,"201 MG Road, Sector 4, Uttar Pradesh - 821720",Cancelled,2025-04-15
+10GWNFY0202B1ZL,GSTIN,IN,Aarav Ember Metals Private Limited,"202 MG Road, Sector 5, Bihar - 829639",Active,2026-05-15
+19YANQI0203U1ZJ,GSTIN,IN,Sameer Granite Depot LLP,"203 MG Road, Sector 6, West Bengal - 837558",Active,2020-06-15
+22HZUZB0204Y1Z7,GSTIN,IN,Uday Lotus (Prop. Packaging Stores),"204 MG Road, Sector 7, Chhattisgarh - 845477",Active,2021-07-15
+23DKQGV0205Q1Z5,GSTIN,IN,Uday Yellow Zari LLP,"205 MG Road, Sector 8, Madhya Pradesh - 853396",Suspended,2022-08-15
+24LIWDT0206W1ZO,GSTIN,IN,Sri Jatin Ivory Quarry Pvt Ltd,"206 MG Road, Sector 9, Gujarat - 861315",Active,2023-09-15
+27EUEKV0207A1ZA,GSTIN,IN,Tanvi Umber Imports & Co,"207 MG Road, Sector 1, Maharashtra, Maharashtra - 869234",Suspended,2024-01-15
+29GBJGZ0208R1Z7,GSTIN,IN,Ritu Olive Yarns Private Limited,"208 MG Road, Sector 2, Karnataka - 877153",Active,2025-02-15
+32NYSTO0209Q1ZE,GSTIN,IN,Sri Meera Fern Bazaar Pvt Ltd,"209 MG Road, Sector 3, Kerala - 885072",Active,2026-03-15
+33KFQXB0210V1ZM,GSTIN,IN,Prisha Harbor Packaging LLP,"210 MG Road, Sector 4, Tamil Nadu - 892991",Active,2020-04-15
+01HBTCU0211A1ZV,GSTIN,IN,Nisha Fern Kitchenware LLP,"211 MG Road, Sector 5, Jammu and Kashmir - 900910",Active,2021-05-15
+03ZVGFF0212Z1ZA,GSTIN,IN,Dev Velvet Spices & Co,"212 MG Road, Sector 6, Punjab - 908829",Active,2022-06-15
+06WFZHU0213M1ZR,GSTIN,IN,Yash Nectar Depot & Co,"213 MG Road, Sector 7, Haryana - 916748",Cancelled,2023-07-15
+07SWJXQ0214X1ZU,GSTIN,IN,Kiran Olive Imports Private Limited,"214 MG Road, Sector 8, Delhi - 924667",Active,2024-08-15
+08SIBLY0215W1Z9,GSTIN,IN,Kiran Teak Logistics LLP,"215 MG Road, Sector 9, Rajasthan - 932586",Active,2025-09-15
+09OJFQH0216S1ZJ,GSTIN,IN,Tanvi Nectar Foods & Co,"216 MG Road, Sector 1, Uttar Pradesh - 940505",Active,2026-01-15
+10LTPRP0217Z1ZK,GSTIN,IN,Sri Eshan Amber Quarry Pvt Ltd,"217 MG Road, Sector 2, Bihar - 948424",Active,2020-02-15
+19IEOKW0218I1Z5,GSTIN,IN,Zoya Quartz Retail LLP,"218 MG Road, Sector 3, West Bengal - 956343",Active,2021-03-15
+22TEAJJ0219J1ZX,GSTIN,IN,Dev Lotus (Prop. Bazaar Foods),"219 MG Road, Sector 4, Chhattisgarh - 964262",Active,2022-04-15
+23BRWBI0220H1ZU,GSTIN,IN,Nisha Xenia Imports & Co,"220 MG Road, Sector 5, Madhya Pradesh - 972181",Active,2023-05-15
+24LVRAH0221E1ZN,GSTIN,IN,Neel Maple Zari & Co,"221 MG Road, Sector 6, Gujarat - 980100",Active,2024-06-15
+27NMTIX0222U1Z0,GSTIN,IN,Sri Kavya Pebble Nursery Pvt Ltd,"222 MG Road, Sector 7, Maharashtra, Maharashtra - 988019",Active,2025-07-15
+29TUXKY0223L1ZI,GSTIN,IN,Bhavya Fern Depot Private Limited,"223 MG Road, Sector 8, Karnataka - 115938",Active,2026-08-15
+32ISXKK0224Y1ZX,GSTIN,IN,Nakul Ember Utilities Private Limited,"224 MG Road, Sector 9, Kerala - 123857",Cancelled,2020-09-15
+33EXJKX0225D1ZW,GSTIN,IN,Sri Charu Kite Imports Pvt Ltd,"225 MG Road, Sector 1, Tamil Nadu - 131776",Active,2021-01-15
+01FWPKF0226M1ZW,GSTIN,IN,Sri Bhavya Velvet Wholesale Pvt Ltd,"226 MG Road, Sector 2, Jammu and Kashmir - 139695",Active,2022-02-15
+03UQSSM0227D1ZH,GSTIN,IN,Harsh Copper Yarns Private Limited,"227 MG Road, Sector 3, Punjab - 147614",Active,2023-03-15
+06VHUVZ0228G1Z1,GSTIN,IN,Sri Dev Olive Foods Pvt Ltd,"228 MG Road, Sector 4, Haryana - 155533",Cancelled,2024-04-15
+07KFIKP0229R1ZY,GSTIN,IN,Farah Teak Metals LLP,"229 MG Road, Sector 5, Delhi - 163452",Active,2025-05-15
+08OQBBG0230D1Z4,GSTIN,IN,Sri Aarav Harbor Logistics Pvt Ltd,"230 MG Road, Sector 6, Rajasthan - 171371",Active,2026-06-15
+09MEODK0231I1ZW,GSTIN,IN,Nisha Jasmine (Prop. Utilities Supplies),"231 MG Road, Sector 7, Uttar Pradesh - 179290",Active,2020-07-15
+10ZAHLM0232Y1ZZ,GSTIN,IN,Sri Pooja Willow Kitchenware Pvt Ltd,"232 MG Road, Sector 8, Bihar - 187209",Active,2021-08-15
+19IOCJN0233V1ZI,GSTIN,IN,Sri Dev Teak Organics Pvt Ltd,"233 MG Road, Sector 9, West Bengal - 195128",Cancelled,2022-09-15
+22GQDKQ0234Y1ZG,GSTIN,IN,Ritu Kite Metals Private Limited,"234 MG Road, Sector 1, Chhattisgarh - 203047",Active,2023-01-15
+23DZBTW0235L1Z2,GSTIN,IN,Zoya Teak Retail Private Limited,"235 MG Road, Sector 2, Madhya Pradesh - 210966",Active,2024-02-15
+24EBWAB0236F1ZR,GSTIN,IN,Sri Kiran Pebble Bazaar Pvt Ltd,"236 MG Road, Sector 3, Gujarat - 218885",Active,2025-03-15
+27XCBAK0237M1ZW,GSTIN,IN,Aarav Willow Foods LLP,"237 MG Road, Sector 4, Maharashtra, Maharashtra - 226804",Active,2026-04-15
+29LSIWE0238T1ZI,GSTIN,IN,Nakul Banyan Yarns Private Limited,"238 MG Road, Sector 5, Karnataka - 234723",Active,2020-05-15
+32TPCJT0239O1ZJ,GSTIN,IN,Uday Dawn Retail & Co,"239 MG Road, Sector 6, Kerala - 242642",Active,2021-06-15
+33AOPPI0240O1ZV,GSTIN,IN,Bhavya Amber Packaging & Co,"240 MG Road, Sector 7, Tamil Nadu - 250561",Active,2022-07-15
+01APDAK0241H1ZJ,GSTIN,IN,Laksh Harbor Packaging Private Limited,"241 MG Road, Sector 8, Jammu and Kashmir - 258480",Active,2023-08-15
+03QAOIY0242G1ZP,GSTIN,IN,Yash Pebble Packaging Private Limited,"242 MG Road, Sector 9, Punjab - 266399",Active,2024-09-15
+06XXILV0243F1Z5,GSTIN,IN,Prisha Jasmine Yarns & Co,"243 MG Road, Sector 1, Haryana - 274318",Active,2025-01-15
+07CCJRD0244K1ZO,GSTIN,IN,Gauri River Depot & Co,"244 MG Road, Sector 2, Delhi - 282237",Active,2026-02-15
+08IGIZB0245G1Z3,GSTIN,IN,Neel Zephyr Packaging & Co,"245 MG Road, Sector 3, Rajasthan - 290156",Active,2020-03-15
+09TVEDG0246N1ZN,GSTIN,IN,Mohan River Hardware Private Limited,"246 MG Road, Sector 4, Uttar Pradesh - 298075",Cancelled,2021-04-15
+10TNGVG0247E1ZZ,GSTIN,IN,Jatin Fern Logistics Private Limited,"247 MG Road, Sector 5, Bihar - 305994",Active,2022-05-15
+19YCAZN0248X1ZM,GSTIN,IN,Pooja Amber Bazaar Private Limited,"248 MG Road, Sector 6, West Bengal - 313913",Active,2023-06-15
+22DXKCQ0249C1ZH,GSTIN,IN,Ojas Fern Retail & Co,"249 MG Road, Sector 7, Chhattisgarh - 321832",Active,2024-07-15
+23POCJP0250Q1ZT,GSTIN,IN,Dev Pebble Kitchenware Private Limited,"250 MG Road, Sector 8, Madhya Pradesh - 329751",Active,2025-08-15
+24IMUGY0251H1Z0,GSTIN,IN,Prisha Dawn Bazaar Private Limited,"251 MG Road, Sector 9, Gujarat - 337670",Active,2026-09-15
+27TPNWD0252M1ZW,GSTIN,IN,Sri Sameer Velvet Foods Pvt Ltd,"252 MG Road, Sector 1, Maharashtra, Maharashtra - 345589",Active,2020-01-15
+29ODWAQ0253J1ZE,GSTIN,IN,Jatin Pebble Nursery Private Limited,"253 MG Road, Sector 2, Karnataka - 353508",Cancelled,2021-02-15
+32SIUNT0254W1ZT,GSTIN,IN,Sri Meera Granite Retail Pvt Ltd,"254 MG Road, Sector 3, Kerala - 361427",Active,2022-03-15
+33LFDLE0255V1Z6,GSTIN,IN,Laksh Fern Metals Private Limited,"255 MG Road, Sector 4, Tamil Nadu - 369346",Active,2023-04-15
+01ZYJNT0256F1Z3,GSTIN,IN,Ira Kite Foods LLP,"256 MG Road, Sector 5, Jammu and Kashmir - 377265",Active,2024-05-15
+03BKLYX0257N1Z5,GSTIN,IN,Charu Fern Organics Private Limited,"257 MG Road, Sector 6, Punjab - 385184",Suspended,2025-06-15
+06CTJAI0258E1ZS,GSTIN,IN,Vikram Amber Yarns Private Limited,"258 MG Road, Sector 7, Haryana - 393103",Active,2026-07-15
+07PUKIW0259F1ZC,GSTIN,IN,Prisha Copper Zari Private Limited,"259 MG Road, Sector 8, Delhi - 401022",Suspended,2020-08-15
+08ADWWL0260K1ZR,GSTIN,IN,Sri Ira Lotus Craft Pvt Ltd,"260 MG Road, Sector 9, Rajasthan - 408941",Active,2021-09-15
+09YVLOG0261S1ZF,GSTIN,IN,Sri Vikram Amber Craft Pvt Ltd,"261 MG Road, Sector 1, Uttar Pradesh - 416860",Active,2022-01-15
+10EFRZX0262K1ZJ,GSTIN,IN,Ojas Kite Jewels Private Limited,"262 MG Road, Sector 2, Bihar - 424779",Active,2023-02-15
+19WBTND0263Z1Z2,GSTIN,IN,Rohan Banyan Yarns & Co,"263 MG Road, Sector 3, West Bengal - 432698",Active,2024-03-15
+22RPUSR0264J1ZX,GSTIN,IN,Vikram Lotus Yarns LLP,"264 MG Road, Sector 4, Chhattisgarh - 440617",Active,2025-04-15
+23SVYKG0265V1ZG,GSTIN,IN,Sri Jatin Harbor Grains Pvt Ltd,"265 MG Road, Sector 5, Madhya Pradesh - 448536",Active,2026-05-15
+24SKTUV0266L1ZP,GSTIN,IN,Neel Harbor (Prop. Ventures Stores),"266 MG Road, Sector 6, Gujarat - 456455",Active,2020-06-15
+27HJNBA0267J1ZT,GSTIN,IN,Sri Yash Olive Grains Pvt Ltd,"267 MG Road, Sector 7, Maharashtra, Maharashtra - 464374",Active,2021-07-15
+29JSOJY0268E1Z9,GSTIN,IN,Sri Harsh Lotus Bazaar Pvt Ltd,"268 MG Road, Sector 8, Karnataka - 472293",Active,2022-08-15
+32LKBYL0269B1Z1,GSTIN,IN,Farah Quartz Organics Private Limited,"269 MG Road, Sector 9, Kerala - 480212",Active,2023-09-15
+33VIQGM0270T1ZK,GSTIN,IN,Neel Maple Organics LLP,"270 MG Road, Sector 1, Tamil Nadu - 488131",Active,2024-01-15
+01EDCRM0271X1Z1,GSTIN,IN,Eshan Saffron Textiles & Co,"271 MG Road, Sector 2, Jammu and Kashmir - 496050",Active,2025-02-15
+03WIWIK0272B1ZC,GSTIN,IN,Sana Lotus Quarry LLP,"272 MG Road, Sector 3, Punjab - 503969",Suspended,2026-03-15
+06AHLMI0273Q1Z4,GSTIN,IN,Dev Zephyr Jewels LLP,"273 MG Road, Sector 4, Haryana - 511888",Cancelled,2020-04-15
+07UORCT0274B1Z1,GSTIN,IN,Nisha Yellow Depot & Co,"274 MG Road, Sector 5, Delhi - 519807",Cancelled,2021-05-15
+08SMBZW0275U1Z3,GSTIN,IN,Meera Kite Craft LLP,"275 MG Road, Sector 6, Rajasthan - 527726",Cancelled,2022-06-15
+09TNMNU0276S1ZG,GSTIN,IN,Sri Ritu Fern Exports Pvt Ltd,"276 MG Road, Sector 7, Uttar Pradesh - 535645",Active,2023-07-15
+10UJSSB0277R1Z8,GSTIN,IN,Sri Kavya Granite Nursery Pvt Ltd,"277 MG Road, Sector 8, Bihar - 543564",Active,2024-08-15
+19YUURJ0278O1ZX,GSTIN,IN,Yash Copper Bazaar & Co,"278 MG Road, Sector 9, West Bengal - 551483",Active,2025-09-15
+22FHZMI0279F1Z8,GSTIN,IN,Sri Kavya Fern Metals Pvt Ltd,"279 MG Road, Sector 1, Chhattisgarh - 559402",Active,2026-01-15
+23ERMNY0280V1ZR,GSTIN,IN,Tanvi Ember Foods & Co,"280 MG Road, Sector 2, Madhya Pradesh - 567321",Active,2020-02-15
+24NGHXU0281N1Z7,GSTIN,IN,Pooja Zephyr Kitchenware Private Limited,"281 MG Road, Sector 3, Gujarat - 575240",Active,2021-03-15
+27RTWSH0282T1Z1,GSTIN,IN,Sri Dev Fern Jewels Pvt Ltd,"282 MG Road, Sector 4, Maharashtra, Maharashtra - 583159",Active,2022-04-15
+29RUCYP0283Q1Z0,GSTIN,IN,Vikram Umber Foods LLP,"283 MG Road, Sector 5, Karnataka - 591078",Active,2023-05-15
+32HKRTT0284C1ZQ,GSTIN,IN,Neel Granite Bazaar LLP,"284 MG Road, Sector 6, Kerala - 598997",Active,2024-06-15
+33DHGBE0285I1ZC,GSTIN,IN,Harsh Maple Ventures Private Limited,"285 MG Road, Sector 7, Tamil Nadu - 606916",Active,2025-07-15
+01YAKJJ0286G1ZQ,GSTIN,IN,Sri Prisha Dawn Organics Pvt Ltd,"286 MG Road, Sector 8, Jammu and Kashmir - 614835",Active,2026-08-15
+03LWIRZ0287O1ZE,GSTIN,IN,Meera Ember Logistics & Co,"287 MG Road, Sector 9, Punjab - 622754",Active,2020-09-15
+06NQLFG0288L1ZS,GSTIN,IN,Nisha Zephyr Agro LLP,"288 MG Road, Sector 1, Haryana - 630673",Active,2021-01-15
+07QQXPA0289C1ZE,GSTIN,IN,Eshan Xenia Logistics Private Limited,"289 MG Road, Sector 2, Delhi - 638592",Active,2022-02-15
+08LVNOX0290E1ZZ,GSTIN,IN,Rohan Velvet Utilities & Co,"290 MG Road, Sector 3, Rajasthan - 646511",Active,2023-03-15
+09BETOC0291U1ZN,GSTIN,IN,Mohan Jasmine Nursery LLP,"291 MG Road, Sector 4, Uttar Pradesh - 654430",Active,2024-04-15
+10ACAKL0292P1Z0,GSTIN,IN,Mohan Harbor Retail & Co,"292 MG Road, Sector 5, Bihar - 662349",Active,2025-05-15
+19MDSPG0293F1Z1,GSTIN,IN,Pooja Granite Zari Private Limited,"293 MG Road, Sector 6, West Bengal - 670268",Suspended,2026-06-15
+22UAFWG0294F1ZA,GSTIN,IN,Aarav Amber Ventures & Co,"294 MG Road, Sector 7, Chhattisgarh - 678187",Active,2020-07-15
+23OLHVB0295V1ZY,GSTIN,IN,Sri Uday Banyan Packaging Pvt Ltd,"295 MG Road, Sector 8, Madhya Pradesh - 686106",Active,2021-08-15
+24GYRLA0296O1Z2,GSTIN,IN,Sri Kiran Nectar Jewels Pvt Ltd,"296 MG Road, Sector 9, Gujarat - 694025",Active,2022-09-15
+27SWLUF0297K1ZE,GSTIN,IN,Sri Yash Harbor Depot Pvt Ltd,"297 MG Road, Sector 1, Maharashtra, Maharashtra - 701944",Active,2023-01-15
+29AXTSJ0298A1Z2,GSTIN,IN,Sameer Fern Yarns LLP,"298 MG Road, Sector 2, Karnataka - 709863",Active,2024-02-15
+32FZOZG0299B1ZX,GSTIN,IN,Sri Yash Dawn Nursery Pvt Ltd,"299 MG Road, Sector 3, Kerala - 717782",Active,2025-03-15
+33BYTNS0300W1ZR,GSTIN,IN,Ojas Umber Wholesale & Co,"300 MG Road, Sector 4, Tamil Nadu - 725701",Cancelled,2026-04-15
+01DJZOO0301U1ZP,GSTIN,IN,Eshan Harbor (Prop. Jewels Supplies),"301 MG Road, Sector 5, Jammu and Kashmir - 733620",Active,2020-05-15
+03WOHWM0302Z1ZL,GSTIN,IN,Sri Vikram Saffron Utilities Pvt Ltd,"302 MG Road, Sector 6, Punjab - 741539",Active,2021-06-15
+06BBBRN0303O1ZR,GSTIN,IN,Sri Eshan Zephyr Grains Pvt Ltd,"303 MG Road, Sector 7, Haryana - 749458",Active,2022-07-15
+07KZCZL0304G1Z4,GSTIN,IN,Sri Sameer Saffron Packaging Pvt Ltd,"304 MG Road, Sector 8, Delhi - 757377",Active,2023-08-15
+08AWAOK0305V1ZB,GSTIN,IN,Tanvi Amber Spices LLP,"305 MG Road, Sector 9, Rajasthan - 765296",Active,2024-09-15
+09HTTWC0306I1Z6,GSTIN,IN,Jatin Umber (Prop. Wholesale Foods),"306 MG Road, Sector 1, Uttar Pradesh - 773215",Active,2025-01-15
+10XKEZY0307B1ZQ,GSTIN,IN,Gauri Nectar Zari Private Limited,"307 MG Road, Sector 2, Bihar - 781134",Active,2026-02-15
+19DDQSM0308E1ZE,GSTIN,IN,Nakul Willow Agro & Co,"308 MG Road, Sector 3, West Bengal - 789053",Cancelled,2020-03-15
+22EXTIS0309Y1ZQ,GSTIN,IN,Sri Meera Quartz Ventures Pvt Ltd,"309 MG Road, Sector 4, Chhattisgarh - 796972",Active,2021-04-15
+23IHKGZ0310U1Z3,GSTIN,IN,Sri Gauri Ember Foods Pvt Ltd,"310 MG Road, Sector 5, Madhya Pradesh - 804891",Active,2022-05-15
+24LICLK0311O1ZI,GSTIN,IN,Mohan Quartz Textiles Private Limited,"311 MG Road, Sector 6, Gujarat - 812810",Active,2023-06-15
+27KXSCW0312C1ZY,GSTIN,IN,Sri Ira Ivory Bazaar Pvt Ltd,"312 MG Road, Sector 7, Maharashtra, Maharashtra - 820729",Cancelled,2024-07-15
+29RWAQG0313B1ZV,GSTIN,IN,Mohan Umber (Prop. Agro Foods),"313 MG Road, Sector 8, Karnataka - 828648",Active,2025-08-15
+32KMSXK0314V1ZT,GSTIN,IN,Sri Pooja Dawn Ventures Pvt Ltd,"314 MG Road, Sector 9, Kerala - 836567",Active,2026-09-15
+33BRREK0315D1ZU,GSTIN,IN,Sri Meera Ivory Hardware Pvt Ltd,"315 MG Road, Sector 1, Tamil Nadu - 844486",Active,2020-01-15
+01IMZWC0316W1ZZ,GSTIN,IN,Dev Amber Hardware & Co,"316 MG Road, Sector 2, Jammu and Kashmir - 852405",Active,2021-02-15
+03RWVZD0317Z1ZS,GSTIN,IN,Farah Saffron Spices Private Limited,"317 MG Road, Sector 3, Punjab - 860324",Active,2022-03-15
+06FWKQG0318C1ZY,GSTIN,IN,Kiran Xenia Retail LLP,"318 MG Road, Sector 4, Haryana - 868243",Active,2023-04-15
+07QCKPV0319Q1ZJ,GSTIN,IN,Dev Copper Imports LLP,"319 MG Road, Sector 5, Delhi - 876162",Cancelled,2024-05-15
+08JDLOC0320R1ZB,GSTIN,IN,Jatin Granite Retail LLP,"320 MG Road, Sector 6, Rajasthan - 884081",Suspended,2025-06-15
+09NWZXT0321Q1ZQ,GSTIN,IN,Kiran Amber Hardware LLP,"321 MG Road, Sector 7, Uttar Pradesh - 892000",Active,2026-07-15
+10PLDLG0322R1ZB,GSTIN,IN,Meera Quartz Agro LLP,"322 MG Road, Sector 8, Bihar - 899919",Active,2020-08-15
+19OANXP0323O1ZF,GSTIN,IN,Sri Rohan Ember Packaging Pvt Ltd,"323 MG Road, Sector 9, West Bengal - 907838",Active,2021-09-15
+22ZMBVO0324Q1Z4,GSTIN,IN,Gauri Willow Retail & Co,"324 MG Road, Sector 1, Chhattisgarh - 915757",Active,2022-01-15
+23LAZPH0325O1Z3,GSTIN,IN,Farah Dawn Retail Private Limited,"325 MG Road, Sector 2, Madhya Pradesh - 923676",Active,2023-02-15
+24JYLJB0326U1Z9,GSTIN,IN,Sri Gauri Kite Grains Pvt Ltd,"326 MG Road, Sector 3, Gujarat - 931595",Active,2024-03-15
+27PMMNR0327M1ZB,GSTIN,IN,Sri Zoya Jasmine Quarry Pvt Ltd,"327 MG Road, Sector 4, Maharashtra, Maharashtra - 939514",Active,2025-04-15
+29ATXOZ0328J1ZS,GSTIN,IN,Zoya Quartz Foods LLP,"328 MG Road, Sector 5, Karnataka - 947433",Active,2026-05-15
+32CTQXV0329P1ZJ,GSTIN,IN,Zoya Dawn Yarns & Co,"329 MG Road, Sector 6, Kerala - 955352",Active,2020-06-15
+33ZLFHM0330T1ZQ,GSTIN,IN,Sri Ritu Nectar Wholesale Pvt Ltd,"330 MG Road, Sector 7, Tamil Nadu - 963271",Active,2021-07-15
+01LGQPB0331F1ZX,GSTIN,IN,Rohan River Yarns & Co,"331 MG Road, Sector 8, Jammu and Kashmir - 971190",Active,2022-08-15
+03CJYJO0332E1ZN,GSTIN,IN,Bhavya Maple Nursery & Co,"332 MG Road, Sector 9, Punjab - 979109",Active,2023-09-15
+06HDONR0333N1Z4,GSTIN,IN,Nisha Teak Packaging & Co,"333 MG Road, Sector 1, Haryana - 987028",Suspended,2024-01-15
+07MYDKZ0334G1ZD,GSTIN,IN,Sri Eshan Xenia Foods Pvt Ltd,"334 MG Road, Sector 2, Delhi - 114947",Active,2025-02-15
+08KUAEP0335W1ZD,GSTIN,IN,Sri Tanvi Olive Ventures Pvt Ltd,"335 MG Road, Sector 3, Rajasthan - 122866",Active,2026-03-15
+09PHOAF0336A1Z9,GSTIN,IN,Kiran Yellow Bazaar & Co,"336 MG Road, Sector 4, Uttar Pradesh - 130785",Suspended,2020-04-15
+10AWSWJ0337D1ZM,GSTIN,IN,Meera Saffron Quarry & Co,"337 MG Road, Sector 5, Bihar - 138704",Active,2021-05-15
+19DSJXO0338N1ZP,GSTIN,IN,Mohan Nectar Logistics LLP,"338 MG Road, Sector 6, West Bengal - 146623",Active,2022-06-15
+22WYWZB0339L1Z6,GSTIN,IN,Pooja Xenia Wholesale Private Limited,"339 MG Road, Sector 7, Chhattisgarh - 154542",Active,2023-07-15
+23AOWUE0340C1Z7,GSTIN,IN,Sri Kavya Harbor Depot Pvt Ltd,"340 MG Road, Sector 8, Madhya Pradesh - 162461",Active,2024-08-15
+24XBPMQ0341Y1ZA,GSTIN,IN,Bhavya Granite Imports & Co,"341 MG Road, Sector 9, Gujarat - 170380",Cancelled,2025-09-15
+27NKDJT0342A1ZM,GSTIN,IN,Nisha Ivory Packaging LLP,"342 MG Road, Sector 1, Maharashtra, Maharashtra - 178299",Active,2026-01-15
+29NFXXJ0343N1ZZ,GSTIN,IN,Dev Willow Zari Private Limited,"343 MG Road, Sector 2, Karnataka - 186218",Active,2020-02-15
+32GWOJR0344N1ZC,GSTIN,IN,Rohan Velvet Metals & Co,"344 MG Road, Sector 3, Kerala - 194137",Active,2021-03-15
+33SNMOP0345D1ZU,GSTIN,IN,Sri Sameer Copper Foods Pvt Ltd,"345 MG Road, Sector 4, Tamil Nadu - 202056",Active,2022-04-15
+01XLVEK0346D1ZG,GSTIN,IN,Sri Meera Ember Organics Pvt Ltd,"346 MG Road, Sector 5, Jammu and Kashmir - 209975",Active,2023-05-15
+03SKBUI0347K1ZS,GSTIN,IN,Vikram Zephyr Ventures Private Limited,"347 MG Road, Sector 6, Punjab - 217894",Active,2024-06-15
+06VMNQI0348C1ZR,GSTIN,IN,Dev Quartz Grains & Co,"348 MG Road, Sector 7, Haryana - 225813",Active,2025-07-15
+07ODHBR0349V1Z3,GSTIN,IN,Bhavya Jasmine Retail LLP,"349 MG Road, Sector 8, Delhi - 233732",Active,2026-08-15
+08YWTZB0350T1ZQ,GSTIN,IN,Neel Willow Quarry & Co,"350 MG Road, Sector 9, Rajasthan - 241651",Cancelled,2020-09-15
+09FOMXJ0351N1Z1,GSTIN,IN,Kavya Jasmine Organics LLP,"351 MG Road, Sector 1, Uttar Pradesh - 249570",Active,2021-01-15
+10KBXWR0352X1Z2,GSTIN,IN,Aarav Copper Craft & Co,"352 MG Road, Sector 2, Bihar - 257489",Active,2022-02-15
+19ARHJN0353T1ZE,GSTIN,IN,Aarav Pebble Packaging LLP,"353 MG Road, Sector 3, West Bengal - 265408",Active,2023-03-15
+22FCDKX0354X1Z0,GSTIN,IN,Tanvi Nectar (Prop. Yarns Stores),"354 MG Road, Sector 4, Chhattisgarh - 273327",Active,2024-04-15
+23PXJYB0355X1Z4,GSTIN,IN,Bhavya River Jewels & Co,"355 MG Road, Sector 5, Madhya Pradesh - 281246",Active,2025-05-15
+24WFTCO0356R1ZT,GSTIN,IN,Vikram Zephyr Hardware LLP,"356 MG Road, Sector 6, Gujarat - 289165",Suspended,2026-06-15
+27ZPKCS0357H1ZO,GSTIN,IN,Nakul Nectar Nursery LLP,"357 MG Road, Sector 7, Maharashtra, Maharashtra - 297084",Active,2020-07-15
+29TVFLU0358F1Z1,GSTIN,IN,Gauri Copper Nursery LLP,"358 MG Road, Sector 8, Karnataka - 305003",Active,2021-08-15
+32YKVWC0359Y1Z7,GSTIN,IN,Ritu Pebble (Prop. Zari Spices),"359 MG Road, Sector 9, Kerala - 312922",Active,2022-09-15
+33NZAWM0360Y1Z4,GSTIN,IN,Uday Harbor Hardware Private Limited,"360 MG Road, Sector 1, Tamil Nadu - 320841",Active,2023-01-15
+01WXSWO0361T1ZV,GSTIN,IN,Kavya Zephyr Imports LLP,"361 MG Road, Sector 2, Jammu and Kashmir - 328760",Cancelled,2024-02-15
+03IJDWR0362V1Z4,GSTIN,IN,Tanvi Quartz Grains Private Limited,"362 MG Road, Sector 3, Punjab - 336679",Suspended,2025-03-15
+06FEDJE0363I1Z4,GSTIN,IN,Aarav Nectar Wholesale & Co,"363 MG Road, Sector 4, Haryana - 344598",Active,2026-04-15
+07YEUJV0364Y1ZO,GSTIN,IN,Pooja Willow Foods Private Limited,"364 MG Road, Sector 5, Delhi - 352517",Active,2020-05-15
+08BODGI0365U1ZW,GSTIN,IN,Mohan Nectar Spices Private Limited,"365 MG Road, Sector 6, Rajasthan - 360436",Active,2021-06-15
+09NINSL0366F1ZM,GSTIN,IN,Nakul Teak Ventures LLP,"366 MG Road, Sector 7, Uttar Pradesh - 368355",Active,2022-07-15
+10DYCWA0367U1ZZ,GSTIN,IN,Neel Kite Nursery & Co,"367 MG Road, Sector 8, Bihar - 376274",Active,2023-08-15
+19NQUIQ0368N1ZU,GSTIN,IN,Nisha Saffron Agro & Co,"368 MG Road, Sector 9, West Bengal - 384193",Cancelled,2024-09-15
+22KBUJE0369A1Z5,GSTIN,IN,Sri Kavya Fern Textiles Pvt Ltd,"369 MG Road, Sector 1, Chhattisgarh - 392112",Active,2025-01-15
+23DOKVZ0370W1ZI,GSTIN,IN,Ira Xenia Agro LLP,"370 MG Road, Sector 2, Madhya Pradesh - 400031",Active,2026-02-15
+24LZRIJ0371O1Z0,GSTIN,IN,Sri Mohan Fern Yarns Pvt Ltd,"371 MG Road, Sector 3, Gujarat - 407950",Active,2020-03-15
+27GWBYN0372H1ZZ,GSTIN,IN,Neel Quartz Packaging LLP,"372 MG Road, Sector 4, Maharashtra, Maharashtra - 415869",Active,2021-04-15
+29GUKWG0373X1Z3,GSTIN,IN,Jatin Amber Nursery & Co,"373 MG Road, Sector 5, Karnataka - 423788",Active,2022-05-15
+32HFKTO0374H1Z4,GSTIN,IN,Yash Maple Wholesale Private Limited,"374 MG Road, Sector 6, Kerala - 431707",Cancelled,2023-06-15
+33NHTDJ0375T1ZV,GSTIN,IN,Sri Neel Ivory Depot Pvt Ltd,"375 MG Road, Sector 7, Tamil Nadu - 439626",Cancelled,2024-07-15
+01WFWPG0376G1ZY,GSTIN,IN,Kiran Maple (Prop. Jewels Stores),"376 MG Road, Sector 8, Jammu and Kashmir - 447545",Active,2025-08-15
+03RCGXR0377I1ZO,GSTIN,IN,Uday Pebble (Prop. Jewels Foods),"377 MG Road, Sector 9, Punjab - 455464",Suspended,2026-09-15
+06ZJRIZ0378E1ZE,GSTIN,IN,Zoya Dawn Jewels LLP,"378 MG Road, Sector 1, Haryana - 463383",Cancelled,2020-01-15
+07PLOGT0379N1ZC,GSTIN,IN,Sri Tanvi Amber Yarns Pvt Ltd,"379 MG Road, Sector 2, Delhi - 471302",Active,2021-02-15
+08ZQFUM0380Y1ZY,GSTIN,IN,Yash Copper Nursery & Co,"380 MG Road, Sector 3, Rajasthan - 479221",Active,2022-03-15
+09KCZAK0381N1ZC,GSTIN,IN,Dev Ivory Hardware LLP,"381 MG Road, Sector 4, Uttar Pradesh - 487140",Active,2023-04-15
+10GXOXF0382B1ZJ,GSTIN,IN,Sameer River Craft & Co,"382 MG Road, Sector 5, Bihar - 495059",Active,2024-05-15
+19NCLJQ0383W1ZD,GSTIN,IN,Ojas Umber Bazaar & Co,"383 MG Road, Sector 6, West Bengal - 502978",Active,2025-06-15
+22VFSCS0384L1Z3,GSTIN,IN,Sameer Yellow Hardware LLP,"384 MG Road, Sector 7, Chhattisgarh - 510897",Active,2026-07-15
+23VNLQU0385C1ZE,GSTIN,IN,Laksh Banyan Quarry & Co,"385 MG Road, Sector 8, Madhya Pradesh - 518816",Active,2020-08-15
+24JKZJZ0386T1ZP,GSTIN,IN,Aarav Umber Hardware Private Limited,"386 MG Road, Sector 9, Gujarat - 526735",Active,2021-09-15
+27AEXCX0387Z1ZB,GSTIN,IN,Meera Teak Imports & Co,"387 MG Road, Sector 1, Maharashtra, Maharashtra - 534654",Active,2022-01-15
+29HVXIG0388D1ZD,GSTIN,IN,Gauri Velvet Craft LLP,"388 MG Road, Sector 2, Karnataka - 542573",Active,2023-02-15
+32RBFBF0389P1ZT,GSTIN,IN,Ritu Saffron (Prop. Foods Supplies),"389 MG Road, Sector 3, Kerala - 550492",Active,2024-03-15
+33LCFSP0390Y1ZB,GSTIN,IN,Sana Ember Exports Private Limited,"390 MG Road, Sector 4, Tamil Nadu - 558411",Active,2025-04-15
+01PJJXL0391Z1ZM,GSTIN,IN,Pooja Velvet Foods Private Limited,"391 MG Road, Sector 5, Jammu and Kashmir - 566330",Active,2026-05-15
+03AQOZA0392G1ZN,GSTIN,IN,Sri Mohan Olive Zari Pvt Ltd,"392 MG Road, Sector 6, Punjab - 574249",Active,2020-06-15
+06UMBQK0393A1Z1,GSTIN,IN,Tanvi Ivory Bazaar LLP,"393 MG Road, Sector 7, Haryana - 582168",Active,2021-07-15
+07HJLXR0394S1ZL,GSTIN,IN,Zoya Banyan Imports Private Limited,"394 MG Road, Sector 8, Delhi - 590087",Active,2022-08-15
+08CPNOP0395J1ZB,GSTIN,IN,Nakul Banyan Imports & Co,"395 MG Road, Sector 9, Rajasthan - 598006",Active,2023-09-15
+09CAWMH0396O1ZW,GSTIN,IN,Kiran Granite Craft Private Limited,"396 MG Road, Sector 1, Uttar Pradesh - 605925",Cancelled,2024-01-15
+10QPZBA0397A1ZN,GSTIN,IN,Charu Zephyr Logistics & Co,"397 MG Road, Sector 2, Bihar - 613844",Active,2025-02-15
+19BGJYW0398L1ZY,GSTIN,IN,Kavya Umber Quarry Private Limited,"398 MG Road, Sector 3, West Bengal - 621763",Active,2026-03-15
+22XUGMA0399X1ZK,GSTIN,IN,Eshan Xenia Exports & Co,"399 MG Road, Sector 4, Chhattisgarh - 629682",Active,2020-04-15
+23ZTUXE0400M1ZQ,GSTIN,IN,Ritu Amber Retail & Co,"400 MG Road, Sector 5, Madhya Pradesh - 637601",Active,2021-05-15
