@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pandas
+pytest
+httpx
+python-dotenv
+python-multipart
+rapidocr-onnxruntime
+pypdfium2
+pillow
+numpy
+fpdf2

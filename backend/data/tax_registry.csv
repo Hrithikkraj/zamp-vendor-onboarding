@@ -1,0 +1,19 @@
+tax_id,tax_id_type,country,legal_name,address,status,registration_date
+29ABCDE0001F1Z9,GSTIN,IN,Asteria Supplies Private Limited,"101 Market Road, Demo District",Active,2021-02-15
+07ABCDE0002F1ZE,GSTIN,IN,Blue Lantern Components,"102 Market Road, Demo District",Active,2022-03-15
+09ABCDE0003F1Z9,GSTIN,IN,Cedar Ridge Trading Private Limited,"103 Market Road, Demo District",Active,2023-04-15
+24ABCDE0004F1ZG,GSTIN,IN,Delta Finch Manufacturing,"104 Market Road, Demo District",Active,2020-05-15
+27ABCDE0005F1Z9,GSTIN,IN,Evergreen Assembly Private Limited,"105 Market Road, Demo District",Active,2021-06-15
+29ABCDE0006F1Z4,GSTIN,IN,Fable Forge Solutions,"106 Market Road, Demo District",Active,2022-07-15
+07ABCDE0007F1Z9,GSTIN,IN,Greyhaven Packaging,"107 Market Road, Demo District",Active,2023-08-15
+09ABCDE0008F1Z4,GSTIN,IN,Harbor Pine Exports Private Limited,"108 Market Road, Demo District",Active,2020-09-15
+24ABCDE0009F1ZB,GSTIN,IN,Indigo Relay Industries,"109 Market Road, Demo District",Active,2021-01-15
+27ABCDE0010F1ZC,GSTIN,IN,Juniper Vale Logistics,"110 Market Road, Demo District",Active,2022-02-15
+29ABCDE0011F1Z7,GSTIN,IN,Kestrel Mesa Products,"111 Market Road, Demo District",Active,2023-03-15
+07ABCDE0012F1ZC,GSTIN,IN,Lotus Circuit Works,"112 Market Road, Demo District",Active,2020-04-15
+09ABCDE0013F1Z7,GSTIN,IN,Mallow Bridge Trading,"113 Market Road, Demo District",Active,2021-05-15
+24ABCDE0014F1ZE,GSTIN,IN,Nimbus Orchard Foods,"114 Market Road, Demo District",Active,2022-06-15
+27ABCDE0015F1Z7,GSTIN,IN,Orchid Tower Services,"115 Market Road, Demo District",Active,2023-07-15
+29ABCDE0016F1Z2,GSTIN,IN,Prairie Lantern Works,"116 Market Road, Demo District",Cancelled,2020-08-15
+07ABCDE0017F1Z7,GSTIN,IN,Quartz Meadow Systems,"117 Market Road, Demo District",Cancelled,2021-09-15
+09ABCDE0018F1Z2,GSTIN,IN,Riverstone Arc Industries,"118 Market Road, Demo District",Suspended,2022-01-15
