@@ -16,7 +16,7 @@ export default function MessagesPanel({ messages }: { messages: Message[] }) {
       <div className="flex gap-2"><Chip selected={tab === 'vendor'} onClick={() => setTab('vendor')}>Vendor</Chip>{both && <Chip selected={tab === 'internal'} onClick={() => setTab('internal')}>Internal</Chip>}</div>
       {available.map((message, index) => (
         <article key={index} className="mt-4 rounded-card border border-ink-200 p-4">
-          <p className="text-caption font-bold text-ink-500">Draft: not sent</p>
+          <p className="text-caption font-bold text-ink-600">Draft: not sent (review before sending)</p>
           <h3 className="mt-2 font-bold">{message.subject}</h3>
           <p className="mt-3 whitespace-pre-wrap text-small text-ink-700">{message.body}</p>
           <Button size="sm" variant="secondary" className="mt-4" onClick={async () => {

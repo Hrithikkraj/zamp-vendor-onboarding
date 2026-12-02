@@ -43,7 +43,7 @@ export default function EmptyState({ picture = 'box', title, text, action, role,
     <div role={role} className={cx('flex flex-col items-center px-4 py-10 text-center', className)}>
       <Illustration picture={picture} />
       <h2 className="mt-4 text-title-2 font-bold text-ink-900">{title}</h2>
-      {text && <p className="mt-1 max-w-[42ch] text-ink-500">{text}</p>}
+      {text && <p className="mt-1 max-w-[42ch] text-ink-600">{text}</p>}
       {action && <div className="mt-5 flex flex-wrap justify-center gap-3">{action}</div>}
     </div>
   )

@@ -3,7 +3,7 @@ import { DOC_LABELS, formatDuration } from '../lib/labels'
 import Card from '../ui/Card'
 
 export default function DocumentPanel({ documents }: { documents: DocumentInfo[] }) {
-  if (!documents.length) return <Card><h3 className="font-bold">Documents</h3><p className="mt-2 text-small text-ink-500">No documents submitted.</p></Card>
+  if (!documents.length) return <Card><h3 className="font-bold text-ink-900">Documents</h3><p className="mt-2 text-small text-ink-600">No documents submitted for this run. Upload documents on New submission to test PDF/OCR extraction.</p></Card>
   return (
     <Card>
       <h3 className="text-title-2 font-bold">Documents</h3>
